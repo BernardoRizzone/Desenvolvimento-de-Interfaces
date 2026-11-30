@@ -34,25 +34,29 @@
     </div>
   </nav>
 
-  <main id="conteudo">
+  <main id="conteudo" class="login-main d-flex align-items-center justify-content-center">
     <section class="container py-5">
-      <h1>Entrar</h1>
-      <p>Acesse para salvar seus roteiros favoritos.</p>
+      <div class="card login-card mx-auto shadow-sm">
+        <div class="card-body p-4 p-md-5">
+          <h1 class="h3 text-center mb-1">Entrar</h1>
+          <p class="text-center mb-4">Acesse para salvar seus roteiros favoritos.</p>
 
-      <form class="needs-validation col-md-6 col-lg-4" novalidate>
-        <div class="mb-3">
-          <label for="loginEmail" class="form-label">E-mail</label>
-          <input type="email" class="form-control" id="loginEmail" autocomplete="username" required>
-          <div class="invalid-feedback">Digite um e-mail válido.</div>
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="loginEmail" autocomplete="username" required>
+              <div class="invalid-feedback">Digite um e-mail válido.</div>
+            </div>
+            <div class="mb-4">
+              <label for="loginSenha" class="form-label">Senha</label>
+              <input type="password" class="form-control" id="loginSenha" autocomplete="current-password" minlength="6" required>
+              <div class="invalid-feedback">A senha precisa ter pelo menos 6 caracteres.</div>
+            </div>
+            <button type="submit" class="btn btn-oliva w-100">Entrar</button>
+            <div class="alert alert-success sucesso d-none mt-3 mb-0" role="status">Login simulado com sucesso (só demonstração).</div>
+          </form>
         </div>
-        <div class="mb-3">
-          <label for="loginSenha" class="form-label">Senha</label>
-          <input type="password" class="form-control" id="loginSenha" autocomplete="current-password" minlength="6" required>
-          <div class="invalid-feedback">A senha precisa ter pelo menos 6 caracteres.</div>
-        </div>
-        <button type="submit" class="btn btn-oliva">Entrar</button>
-        <div class="alert alert-success sucesso d-none mt-3" role="status">Login simulado com sucesso (só demonstração).</div>
-      </form>
+      </div>
     </section>
   </main>
 

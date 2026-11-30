@@ -72,3 +72,27 @@ a:not(.btn):not(.nav-link):not(.navbar-brand){color:var(--terra)}
 .card:has(.stretched-link):hover{border-color:var(--terra);box-shadow:0 .25rem .75rem rgba(0,0,0,.15)}
 .card:has(.stretched-link:focus-visible){outline:3px solid var(--terra);outline-offset:2px}
 .card-body .stretched-link{display:inline-block;margin-top:.25rem}
+
+/* Login centralizado na tela */
+.login-main{min-height:calc(100vh - 210px)}
+.login-card{width:100%;max-width:420px}
+
+/* Avaliações */
+.depoimento{border-top:5px solid var(--terra)}
+.avatar{display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;flex:none;border-radius:50%;background:var(--terra);color:var(--on-terra);font-weight:700}
+.estrelas{color:var(--terra);font-size:1.25rem;letter-spacing:.15rem}
+.depoimento blockquote{font-style:italic}
+
+/* Efeito ao passar o mouse (ou focar com o teclado) nos cartões dos atrativos */
+.card:has(.thumb-img){overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.thumb-img{transition:transform .5s ease,filter .5s ease}
+.card:has(.thumb-img):hover,.card:has(.thumb-img):focus-within{transform:translateY(-6px);border-color:var(--terra);box-shadow:0 .75rem 1.5rem rgba(0,0,0,.22)}
+.card:has(.thumb-img):hover .thumb-img,.card:has(.thumb-img):focus-within .thumb-img{transform:scale(1.12);filter:saturate(1.25) brightness(1.05)}
+.card:has(.thumb-img):hover .card-title,.card:has(.thumb-img):focus-within .card-title{color:var(--terra)}
+.card:has(.thumb-img):hover .stretched-link,.card:has(.thumb-img):focus-within .stretched-link{text-decoration:underline;text-underline-offset:4px}
+/* Respeita quem prefere menos movimento (WCAG 2.3.3) */
+@media (prefers-reduced-motion:reduce){
+  .card:has(.thumb-img),.thumb-img{transition:none}
+  .card:has(.thumb-img):hover,.card:has(.thumb-img):focus-within,
+  .card:has(.thumb-img):hover .thumb-img,.card:has(.thumb-img):focus-within .thumb-img{transform:none}
+}

@@ -6,8 +6,8 @@ O site  nasceu com o objetivo de facilitar a experiência de quem visita ou mora
 
 - **Aluno:** Bernardo Rizzone Sousa Vale de Araujo
 - **RA:** 22651897
-- **Site publicado:** https://bernardorizzone.github.io/Desenvolvimento-de-Interfaces/projeto_final/index.html
-- **Repositório:** https://github.com/BernardoRizzone/Desenvolvimento-de-Interfaces/projeto_final
+- **Site publicado:** 
+- **Repositório:** 
 
 ---
 
@@ -42,10 +42,10 @@ projeto_final/
 
 ## Páginas e recursos
 
-- **Início:** carrossel com 3 slides (com botão de pausar), cartões de destaque e cartões explicativos sobre Brasília.
+- **Início:** carrossel com 3 slides (com botão de pausar), cartões de destaque, cartões explicativos sobre Brasília e seção de avaliações de visitantes (depoimentos **fictícios**, criados para fins acadêmicos e identificados como tais na página).
 - **Atrativos:** campo de pesquisa por nome e abas de categorias (Todos, Arquitetura, Natureza, Cultura e lazer), com 8 cartões.
 - **Contato:** formulário com nome, e-mail, interesse e mensagem, com validação e mensagens de erro claras.
-- **Entrar:** formulário de login com validação (apenas demonstração, sem servidor).
+- **Entrar:** formulário de login centralizado na tela, dentro de um cartão, com validação (apenas demonstração, sem servidor).
 - **Em todas as páginas:** menu responsivo, rodapé e barra de acessibilidade (modo claro/escuro, aumentar e diminuir a fonte).
 
 ---
